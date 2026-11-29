@@ -81,8 +81,8 @@ Smaller open-source work: [smartplay-hk-oss](https://github.com/lst97/smartplay-
 
 ```text
 🌞 Morning                180 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.46 % 
-🌆 Daytime                3264 commits        ███████░░░░░░░░░░░░░░░░░░   26.52 % 
-🌃 Evening                5721 commits        ████████████░░░░░░░░░░░░░   46.47 % 
+🌆 Daytime                3264 commits        ███████░░░░░░░░░░░░░░░░░░   26.51 % 
+🌃 Evening                5722 commits        ████████████░░░░░░░░░░░░░   46.48 % 
 🌙 Night                  3145 commits        ██████░░░░░░░░░░░░░░░░░░░   25.55 % 
 ```
 📅 **I'm Most Productive on Sunday** 
@@ -90,8 +90,8 @@ Smaller open-source work: [smartplay-hk-oss](https://github.com/lst97/smartplay-
 ```text
 Monday                   1891 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.36 % 
 Tuesday                  1781 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.47 % 
-Wednesday                1586 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.88 % 
-Thursday                 1750 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.22 % 
+Wednesday                1587 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.89 % 
+Thursday                 1750 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.21 % 
 Friday                   1747 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.19 % 
 Saturday                 1478 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.01 % 
 Sunday                   2077 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.87 % 
@@ -104,24 +104,24 @@ Sunday                   2077 commits        ████░░░░░░░�
 🕑︎ Time Zone: Australia/Melbourne
 
 💬 Programming Languages: 
-Other                    82 hrs 59 mins      ███████████████████████░░   92.04 % 
-Image (png)              2 hrs 49 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.14 % 
-Rust                     2 hrs 47 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.10 % 
-Markdown                 44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.82 % 
-JSON                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
+Other                    78 hrs 59 mins      ███████████████████████░░   92.01 % 
+Image (png)              2 hrs 44 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.19 % 
+Rust                     2 hrs 35 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.01 % 
+Markdown                 39 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
+TOML                     16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
 
 🔥 Editors: 
-Pi                       90 hrs 9 mins       █████████████████████████   100.00 % 
+Pi                       85 hrs 50 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-cabinet-studio-design    88 hrs 18 mins      ████████████████████████░   97.94 % 
-tmp                      34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
-CabMasterProV12.1        31 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
-cabinet-studio-web       27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
-canton-101-server        15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
+cabinet-studio-design    83 hrs 59 mins      ████████████████████████░   97.83 % 
+tmp                      34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
+CabMasterProV12.1        31 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
+cabinet-studio-web       27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+canton-101-server        15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
 
 💻 Operating System: 
-Mac                      90 hrs 9 mins       █████████████████████████   100.00 % 
+Mac                      85 hrs 50 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -147,7 +147,7 @@ Rust                     3 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/lst97/lst97/main/assets/bar_graph.png)
 
 
- Last Updated on 28/11/2026 01:48:00 UTC
+ Last Updated on 29/11/2026 00:04:46 UTC
 <!--END_SECTION:waka-->
 
 </details>
