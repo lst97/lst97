@@ -67,7 +67,7 @@ Smaller open-source work: [smartplay-hk-oss](https://github.com/lst97/smartplay-
 
 **🐱 My GitHub Data** 
 
-> 📦 412.6 kB Used in GitHub's Storage 
+> 📦 412.7 kB Used in GitHub's Storage 
  > 
 > 🏆 3,828 Contributions in the Year 2026
  > 
@@ -104,24 +104,23 @@ Sunday                   1791 commits        ████░░░░░░░�
 🕑︎ Time Zone: Australia/Melbourne
 
 💬 Programming Languages: 
-Other                    57 hrs 44 mins      ███████████████████████░░   90.73 % 
-Image (png)              2 hrs 44 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
-Rust                     1 hr 55 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
-Markdown                 33 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
-TOML                     19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
+Other                    51 hrs 45 mins      ███████████████████████░░   90.28 % 
+Image (png)              2 hrs 41 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.69 % 
+Rust                     1 hr 41 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.95 % 
+Markdown                 28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.83 % 
+TOML                     24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
 
 🔥 Editors: 
-Pi                       63 hrs 39 mins      █████████████████████████   100.00 % 
+Pi                       57 hrs 19 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-cabinet-studio-design    63 hrs 3 mins       █████████████████████████   99.08 % 
-tmp                      20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
-cabinet-studio-cnc       7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
-PaddleOCR-VL-Project     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
-cabinet-studio-web       0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+cabinet-studio-design    53 hrs 58 mins      ████████████████████████░   94.15 % 
+cabinet-studio-cnc       3 hrs 13 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
+PaddleOCR-VL-Project     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
+cabinet-studio           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 💻 Operating System: 
-Mac                      63 hrs 39 mins      █████████████████████████   100.00 % 
+Mac                      57 hrs 19 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -147,7 +146,7 @@ Rust                     3 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/lst97/lst97/main/assets/bar_graph.png)
 
 
- Last Updated on 03/12/2026 19:56:23 UTC
+ Last Updated on 05/12/2026 01:18:06 UTC
 <!--END_SECTION:waka-->
 
 </details>
