@@ -61,7 +61,7 @@ Smaller open-source work: [smartplay-hk-oss](https://github.com/lst97/smartplay-
 <!--START_SECTION:waka-->
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-826%20hrs%2046%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-70.81%20million%20lines%20of%20code-blue?style=flat)
 
@@ -104,24 +104,24 @@ Sunday                   1791 commits        ████░░░░░░░�
 🕑︎ Time Zone: Australia/Melbourne
 
 💬 Programming Languages: 
-Other                    57 hrs 39 mins      ██████████████████████░░░   89.09 % 
-Image (png)              3 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.88 % 
-Rust                     2 hrs 12 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.41 % 
-Markdown                 37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.97 % 
-TOML                     30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
+Other                    59 hrs 46 mins      ██████████████████████░░░   88.96 % 
+Image (png)              3 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.62 % 
+Rust                     2 hrs 28 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 % 
+Markdown                 44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
+TOML                     30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
 
 🔥 Editors: 
-Pi                       64 hrs 43 mins      █████████████████████████   100.00 % 
+Pi                       67 hrs 11 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-cabinet-studio-design    51 hrs 17 mins      ████████████████████░░░░░   79.25 % 
-cabinet-studio-cnc       13 hrs 2 mins       █████░░░░░░░░░░░░░░░░░░░░   20.16 % 
-Downloads                15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 % 
+cabinet-studio-design    51 hrs 34 mins      ███████████████████░░░░░░   76.76 % 
+cabinet-studio-cnc       15 hrs 14 mins      ██████░░░░░░░░░░░░░░░░░░░   22.67 % 
+Downloads                15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
 PaddleOCR-VL-Project     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
 cabinet-studio           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 💻 Operating System: 
-Mac                      64 hrs 43 mins      █████████████████████████   100.00 % 
+Mac                      67 hrs 11 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -147,7 +147,7 @@ Rust                     3 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/lst97/lst97/main/assets/bar_graph.png)
 
 
- Last Updated on 06/12/2026 00:31:47 UTC
+ Last Updated on 07/12/2026 00:36:49 UTC
 <!--END_SECTION:waka-->
 
 </details>
