@@ -63,13 +63,13 @@ Smaller open-source work: [smartplay-hk-oss](https://github.com/lst97/smartplay-
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-70.81%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-70.84%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 412.7 kB Used in GitHub's Storage 
  > 
-> 🏆 3,837 Contributions in the Year 2026
+> 🏆 3,877 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -80,21 +80,21 @@ Smaller open-source work: [smartplay-hk-oss](https://github.com/lst97/smartplay-
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                192 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
-🌆 Daytime                3060 commits        ███████░░░░░░░░░░░░░░░░░░   28.05 % 
-🌃 Evening                5158 commits        ████████████░░░░░░░░░░░░░   47.28 % 
-🌙 Night                  2499 commits        ██████░░░░░░░░░░░░░░░░░░░   22.91 % 
+🌞 Morning                192 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
+🌆 Daytime                3065 commits        ███████░░░░░░░░░░░░░░░░░░   27.99 % 
+🌃 Evening                5179 commits        ████████████░░░░░░░░░░░░░   47.30 % 
+🌙 Night                  2513 commits        ██████░░░░░░░░░░░░░░░░░░░   22.95 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   1748 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.02 % 
-Tuesday                  1596 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.63 % 
-Wednesday                1308 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.99 % 
-Thursday                 1515 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.89 % 
-Friday                   1613 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.79 % 
-Saturday                 1338 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.27 % 
-Sunday                   1791 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.42 % 
+Monday                   1767 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.14 % 
+Tuesday                  1596 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.58 % 
+Wednesday                1308 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.95 % 
+Thursday                 1536 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.03 % 
+Friday                   1613 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.73 % 
+Saturday                 1338 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.22 % 
+Sunday                   1791 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.36 % 
 ```
 
 
@@ -104,24 +104,24 @@ Sunday                   1791 commits        ████░░░░░░░�
 🕑︎ Time Zone: Australia/Melbourne
 
 💬 Programming Languages: 
-Other                    59 hrs 46 mins      ██████████████████████░░░   88.96 % 
-Image (png)              3 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.62 % 
-Rust                     2 hrs 28 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.69 % 
-Markdown                 44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
-TOML                     30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
+Other                    58 hrs 32 mins      ██████████████████████░░░   89.32 % 
+Image (png)              2 hrs 38 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.02 % 
+Rust                     2 hrs 23 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.66 % 
+Markdown                 51 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
+TOML                     27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.71 % 
 
 🔥 Editors: 
-Pi                       67 hrs 11 mins      █████████████████████████   100.00 % 
+Pi                       65 hrs 32 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-cabinet-studio-design    51 hrs 34 mins      ███████████████████░░░░░░   76.76 % 
-cabinet-studio-cnc       15 hrs 14 mins      ██████░░░░░░░░░░░░░░░░░░░   22.67 % 
-Downloads                15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
-PaddleOCR-VL-Project     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
-cabinet-studio           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+cabinet-studio-design    41 hrs 56 mins      ████████████████░░░░░░░░░   64.00 % 
+cabinet-studio-cnc       20 hrs 27 mins      ████████░░░░░░░░░░░░░░░░░   31.23 % 
+forma-models             2 hrs 1 min         █░░░░░░░░░░░░░░░░░░░░░░░░   03.10 % 
+tmp                      48 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
+Downloads                15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
 
 💻 Operating System: 
-Mac                      67 hrs 11 mins      █████████████████████████   100.00 % 
+Mac                      65 hrs 32 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -147,7 +147,7 @@ Rust                     3 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/lst97/lst97/main/assets/bar_graph.png)
 
 
- Last Updated on 07/12/2026 00:36:49 UTC
+ Last Updated on 08/12/2026 06:18:43 UTC
 <!--END_SECTION:waka-->
 
 </details>
