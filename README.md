@@ -104,24 +104,24 @@ Sunday                   1791 commits        ████░░░░░░░�
 🕑︎ Time Zone: Australia/Melbourne
 
 💬 Programming Languages: 
-Other                    58 hrs 32 mins      ██████████████████████░░░   89.32 % 
-Image (png)              2 hrs 38 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.02 % 
-Rust                     2 hrs 23 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.66 % 
-Markdown                 51 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
-TOML                     27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.71 % 
+Other                    59 hrs 19 mins      ██████████████████████░░░   89.56 % 
+Image (png)              2 hrs 29 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.76 % 
+Rust                     2 hrs 21 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.57 % 
+Markdown                 55 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.40 % 
+TOML                     26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
 
 🔥 Editors: 
-Pi                       65 hrs 32 mins      █████████████████████████   100.00 % 
+Pi                       66 hrs 14 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-cabinet-studio-design    41 hrs 56 mins      ████████████████░░░░░░░░░   64.00 % 
-cabinet-studio-cnc       20 hrs 27 mins      ████████░░░░░░░░░░░░░░░░░   31.23 % 
-forma-models             2 hrs 1 min         █░░░░░░░░░░░░░░░░░░░░░░░░   03.10 % 
-tmp                      48 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
+cabinet-studio-design    34 hrs 3 mins       █████████████░░░░░░░░░░░░   51.43 % 
+cabinet-studio-cnc       28 hrs 50 mins      ███████████░░░░░░░░░░░░░░   43.54 % 
+forma-models             2 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.38 % 
+tmp                      48 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
 Downloads                15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
 
 💻 Operating System: 
-Mac                      65 hrs 32 mins      █████████████████████████   100.00 % 
+Mac                      66 hrs 14 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -147,7 +147,7 @@ Rust                     3 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/lst97/lst97/main/assets/bar_graph.png)
 
 
- Last Updated on 08/12/2026 06:18:43 UTC
+ Last Updated on 09/12/2026 03:58:47 UTC
 <!--END_SECTION:waka-->
 
 </details>
