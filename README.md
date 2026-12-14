@@ -81,19 +81,19 @@ Smaller open-source work: [smartplay-hk-oss](https://github.com/lst97/smartplay-
 
 ```text
 🌞 Morning                192 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.71 % 
-🌆 Daytime                3162 commits        ███████░░░░░░░░░░░░░░░░░░   28.20 % 
-🌃 Evening                5310 commits        ████████████░░░░░░░░░░░░░   47.36 % 
-🌙 Night                  2548 commits        ██████░░░░░░░░░░░░░░░░░░░   22.73 % 
+🌆 Daytime                3162 commits        ███████░░░░░░░░░░░░░░░░░░   28.21 % 
+🌃 Evening                5310 commits        ████████████░░░░░░░░░░░░░   47.37 % 
+🌙 Night                  2545 commits        ██████░░░░░░░░░░░░░░░░░░░   22.70 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   1793 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.99 % 
-Tuesday                  1597 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.24 % 
+Monday                   1793 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.00 % 
+Tuesday                  1597 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.25 % 
 Wednesday                1360 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.13 % 
 Thursday                 1595 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.23 % 
 Friday                   1659 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.80 % 
-Saturday                 1402 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
+Saturday                 1399 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.48 % 
 Sunday                   1806 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.11 % 
 ```
 
@@ -104,24 +104,24 @@ Sunday                   1806 commits        ████░░░░░░░�
 🕑︎ Time Zone: Australia/Melbourne
 
 💬 Programming Languages: 
-Other                    57 hrs 12 mins      ██████████████████████░░░   88.72 % 
-Rust                     3 hrs 16 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.08 % 
-Image (png)              2 hrs 49 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.37 % 
-Markdown                 39 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.03 % 
-JSON                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
+Other                    63 hrs 5 mins       ██████████████████████░░░   89.19 % 
+Rust                     3 hrs 40 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.20 % 
+Image (png)              2 hrs 51 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.05 % 
+Markdown                 34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
+JSON                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
 
 🔥 Editors: 
-Pi                       64 hrs 28 mins      █████████████████████████   100.00 % 
+Pi                       70 hrs 44 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-cabinet-studio-cnc       32 hrs 6 mins       ████████████░░░░░░░░░░░░░   49.80 % 
-cabinet-studio-design    27 hrs 8 mins       ███████████░░░░░░░░░░░░░░   42.09 % 
-forma-models             2 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
-cabinet-studio-sculta-mod1 hr 47 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
-tmp                      49 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.28 % 
+cabinet-studio-cnc       35 hrs 15 mins      ████████████░░░░░░░░░░░░░   49.84 % 
+cabinet-studio-design    30 hrs 7 mins       ███████████░░░░░░░░░░░░░░   42.59 % 
+forma-models             2 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.17 % 
+cabinet-studio-sculta-mod1 hr 47 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.54 % 
+tmp                      49 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
 
 💻 Operating System: 
-Mac                      64 hrs 28 mins      █████████████████████████   100.00 % 
+Mac                      70 hrs 44 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -133,11 +133,11 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               53 repos            ███████████░░░░░░░░░░░░░░   43.44 % 
-HTML                     9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.38 % 
-Shell                    4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.28 % 
-Rust                     4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.28 % 
-Go                       3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
+TypeScript               53 repos            ███████████░░░░░░░░░░░░░░   43.80 % 
+HTML                     9 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.44 % 
+Shell                    4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
+Rust                     4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
+Go                       3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.48 % 
 ```
 
 
@@ -147,7 +147,7 @@ Go                       3 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/lst97/lst97/main/assets/bar_graph.png)
 
 
- Last Updated on 13/12/2026 07:46:47 UTC
+ Last Updated on 14/12/2026 08:13:19 UTC
 <!--END_SECTION:waka-->
 
 </details>
