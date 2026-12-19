@@ -63,13 +63,13 @@ Smaller open-source work: [smartplay-hk-oss](https://github.com/lst97/smartplay-
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-75.83%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-75.96%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 412.9 kB Used in GitHub's Storage 
  > 
-> 🏆 4,247 Contributions in the Year 2026
+> 🏆 4,307 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -80,21 +80,21 @@ Smaller open-source work: [smartplay-hk-oss](https://github.com/lst97/smartplay-
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                196 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
-🌆 Daytime                3202 commits        ███████░░░░░░░░░░░░░░░░░░   28.28 % 
-🌃 Evening                5339 commits        ████████████░░░░░░░░░░░░░   47.15 % 
-🌙 Night                  2587 commits        ██████░░░░░░░░░░░░░░░░░░░   22.85 % 
+🌞 Morning                196 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
+🌆 Daytime                3211 commits        ███████░░░░░░░░░░░░░░░░░░   28.21 % 
+🌃 Evening                5339 commits        ████████████░░░░░░░░░░░░░   46.90 % 
+🌙 Night                  2638 commits        ██████░░░░░░░░░░░░░░░░░░░   23.17 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   1793 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.83 % 
-Tuesday                  1610 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.22 % 
-Wednesday                1391 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.28 % 
-Thursday                 1602 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.15 % 
-Friday                   1675 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.79 % 
-Saturday                 1399 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.35 % 
-Sunday                   1854 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.37 % 
+Monday                   1793 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.75 % 
+Tuesday                  1610 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
+Wednesday                1404 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.33 % 
+Thursday                 1612 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.16 % 
+Friday                   1684 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.79 % 
+Saturday                 1399 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.29 % 
+Sunday                   1882 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.53 % 
 ```
 
 
@@ -104,51 +104,51 @@ Sunday                   1854 commits        ████░░░░░░░�
 🕑︎ Time Zone: Australia/Melbourne
 
 💬 Programming Languages: 
-Other                    42 hrs 1 min        ████████████████░░░░░░░░░   64.29 % 
-Rust                     17 hrs 35 mins      ███████░░░░░░░░░░░░░░░░░░   26.91 % 
-Image (png)              2 hrs 27 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.76 % 
-Markdown                 1 hr 34 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.40 % 
-JSON                     23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
+Other                    35 hrs 37 mins      ████████████████░░░░░░░░░   65.87 % 
+Rust                     14 hrs 15 mins      ███████░░░░░░░░░░░░░░░░░░   26.37 % 
+Image (png)              1 hr 48 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.35 % 
+Markdown                 1 hr 20 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.50 % 
+JSON                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 % 
 
 🔥 Editors: 
-Zed                      33 hrs 24 mins      █████████████░░░░░░░░░░░░   51.11 % 
-Pi                       31 hrs 57 mins      ████████████░░░░░░░░░░░░░   48.89 % 
+Pi                       29 hrs 7 mins       █████████████░░░░░░░░░░░░   53.86 % 
+Zed                      24 hrs 56 mins      ████████████░░░░░░░░░░░░░   46.14 % 
 
 🐱‍💻 Projects: 
-cabinet-studio-design    25 hrs 59 mins      ██████████░░░░░░░░░░░░░░░   39.76 % 
-cabinet-studio-cnc       20 hrs 13 mins      ████████░░░░░░░░░░░░░░░░░   30.95 % 
-Blum_hinge_drilling_spec_14 hrs 33 mins      ██████░░░░░░░░░░░░░░░░░░░   22.27 % 
-cabinet-studio-crates    1 hr 19 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
-cabinet-studio-sculta-mod1 hr 5 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.67 % 
+cabinet-studio-design    23 hrs 17 mins      ███████████░░░░░░░░░░░░░░   43.08 % 
+cabinet-studio-cnc       15 hrs 36 mins      ███████░░░░░░░░░░░░░░░░░░   28.88 % 
+Blum_hinge_drilling_spec_10 hrs 27 mins      █████░░░░░░░░░░░░░░░░░░░░   19.35 % 
+cabinet-studio-crates    2 hrs 28 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.58 % 
+cabinet-studio-plugins   58 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
 
 💻 Operating System: 
-Mac                      65 hrs 21 mins      █████████████████████████   100.00 % 
+Mac                      54 hrs 4 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 33 hrs 24 mins (51.11%)
+⏱ AI Coding Time: 24 hrs 56 mins (46.14%)
 
-✍️ 79,019 lines written by AI, 21,119 lines written by hand (78.91% AI-written)
+✍️ 64,939 lines written by AI, 9,634 lines written by hand (87.08% AI-written)
 
-🔤 3,415,964,458 Input Tokens, 13,746,509 Output Tokens
+🔤 2,489,196,568 Input Tokens, 10,774,085 Output Tokens
 
-💵 $20426.11 Estimated AI Cost This Week
+💵 $14738.96 Estimated AI Cost This Week
 
-🧠 17186 AI Sessions, 1949 AI Prompts
+🧠 12828 AI Sessions, 1333 AI Prompts
 
-Ember                    56,229 lines        ████████████████████░░░░░   81.55 % 
-DeepSeek                 4,160 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   06.03 % 
-Qwen                     4,066 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   05.90 % 
-Jev                      3,559 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   05.16 % 
-GPT                      893 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.30 % 
+Ember                    44,552 lines        ████████████████████░░░░░   79.15 % 
+DeepSeek                 4,160 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   07.39 % 
+Qwen                     4,066 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   07.22 % 
+Jev                      3,122 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   05.55 % 
+GPT                      340 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 78.91% of written lines came from AI
-📄 Detailed Prompter — average 1,261 characters per prompt
+🤖 AI-Driven — 87.08% of written lines came from AI
+📚 Verbose Prompter — average 1,576 characters per prompt
 🎯 One-Shot Prompter — average 0 prompts per session
-🚀 High AI Trust — 33.73% of changed lines were hand-edited
+🚀 High AI Trust — 27.56% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -168,7 +168,7 @@ Go                       3 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/lst97/lst97/main/assets/bar_graph.png)
 
 
- Last Updated on 18/12/2026 22:26:10 UTC
+ Last Updated on 19/12/2026 21:42:05 UTC
 <!--END_SECTION:waka-->
 
 </details>
