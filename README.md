@@ -104,51 +104,51 @@ Sunday                   1888 commits        ████░░░░░░░�
 🕑︎ Time Zone: Australia/Melbourne
 
 💬 Programming Languages: 
-Other                    37 hrs 21 mins      ██████████████████░░░░░░░   71.22 % 
-Rust                     10 hrs 47 mins      █████░░░░░░░░░░░░░░░░░░░░   20.58 % 
-Image (png)              2 hrs 10 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.16 % 
-Markdown                 1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.09 % 
-JSON                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
+Other                    39 hrs 4 mins       ██████████████████░░░░░░░   73.33 % 
+Rust                     9 hrs 53 mins       █████░░░░░░░░░░░░░░░░░░░░   18.55 % 
+Image (png)              2 hrs 21 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 % 
+Markdown                 1 hr 2 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.97 % 
+WebGPU Shading Language  11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
 
 🔥 Editors: 
-Pi                       33 hrs 57 mins      ████████████████░░░░░░░░░   64.75 % 
-Zed                      18 hrs 29 mins      █████████░░░░░░░░░░░░░░░░   35.25 % 
+Pi                       37 hrs 2 mins       █████████████████░░░░░░░░   69.51 % 
+Zed                      16 hrs 15 mins      ████████░░░░░░░░░░░░░░░░░   30.49 % 
 
 🐱‍💻 Projects: 
-cabinet-studio-design    24 hrs 43 mins      ████████████░░░░░░░░░░░░░   47.14 % 
-cabinet-studio-cnc       13 hrs 34 mins      ██████░░░░░░░░░░░░░░░░░░░   25.89 % 
-Blum_hinge_drilling_spec_8 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.44 % 
-cabinet-studio-crates    2 hrs 31 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.82 % 
-Comfy-Tatami             1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
+cabinet-studio-design    26 hrs 55 mins      █████████████░░░░░░░░░░░░   50.51 % 
+cabinet-studio-cnc       11 hrs 35 mins      █████░░░░░░░░░░░░░░░░░░░░   21.73 % 
+Blum_hinge_drilling_spec_7 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.21 % 
+Comfy-Tatami             3 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.84 % 
+cabinet-studio-crates    2 hrs 31 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.75 % 
 
 💻 Operating System: 
-Mac                      52 hrs 27 mins      █████████████████████████   100.00 % 
+Mac                      53 hrs 17 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 29 mins (35.25%)
+⏱ AI Coding Time: 16 hrs 15 mins (30.49%)
 
-✍️ 43,487 lines written by AI, 8,725 lines written by hand (83.29% AI-written)
+✍️ 40,949 lines written by AI, 8,372 lines written by hand (83.03% AI-written)
 
-🔤 1,848,470,753 Input Tokens, 8,249,121 Output Tokens
+🔤 1,752,163,909 Input Tokens, 7,585,266 Output Tokens
 
-💵 $10794.40 Estimated AI Cost This Week
+💵 $10288.10 Estimated AI Cost This Week
 
-🧠 9241 AI Sessions, 891 AI Prompts
+🧠 8448 AI Sessions, 831 AI Prompts
 
-Ember                    24,538 lines        █████████████████░░░░░░░░   68.81 % 
-DeepSeek                 4,160 lines         ███░░░░░░░░░░░░░░░░░░░░░░   11.67 % 
-Qwen                     4,066 lines         ███░░░░░░░░░░░░░░░░░░░░░░   11.40 % 
-Jev                      2,655 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   07.44 % 
-GPT                      204 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
+Ember                    22,032 lines        █████████████████░░░░░░░░   66.51 % 
+DeepSeek                 4,160 lines         ███░░░░░░░░░░░░░░░░░░░░░░   12.56 % 
+Qwen                     4,036 lines         ███░░░░░░░░░░░░░░░░░░░░░░   12.18 % 
+Jev                      2,655 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   08.02 % 
+GPT                      202 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 83.29% of written lines came from AI
-📚 Verbose Prompter — average 2,102 characters per prompt
+🤖 AI-Driven — 83.03% of written lines came from AI
+📚 Verbose Prompter — average 2,206 characters per prompt
 🎯 One-Shot Prompter — average 0 prompts per session
-🚀 High AI Trust — 35.45% of changed lines were hand-edited
+🚀 High AI Trust — 36.5% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -168,7 +168,7 @@ Go                       3 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/lst97/lst97/main/assets/bar_graph.png)
 
 
- Last Updated on 20/12/2026 21:58:12 UTC
+ Last Updated on 22/12/2026 01:04:13 UTC
 <!--END_SECTION:waka-->
 
 </details>
