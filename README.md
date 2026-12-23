@@ -63,13 +63,13 @@ Smaller open-source work: [smartplay-hk-oss](https://github.com/lst97/smartplay-
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-75.96%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-76.00%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 412.8 kB Used in GitHub's Storage 
  > 
-> 🏆 4,313 Contributions in the Year 2026
+> 🏆 4,327 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -81,20 +81,20 @@ Smaller open-source work: [smartplay-hk-oss](https://github.com/lst97/smartplay-
 
 ```text
 🌞 Morning                196 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
-🌆 Daytime                3211 commits        ███████░░░░░░░░░░░░░░░░░░   28.19 % 
-🌃 Evening                5345 commits        ████████████░░░░░░░░░░░░░   46.93 % 
-🌙 Night                  2638 commits        ██████░░░░░░░░░░░░░░░░░░░   23.16 % 
+🌆 Daytime                3219 commits        ███████░░░░░░░░░░░░░░░░░░   28.23 % 
+🌃 Evening                5351 commits        ████████████░░░░░░░░░░░░░   46.92 % 
+🌙 Night                  2638 commits        ██████░░░░░░░░░░░░░░░░░░░   23.13 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   1793 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.74 % 
-Tuesday                  1610 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
-Wednesday                1404 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.33 % 
-Thursday                 1612 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.15 % 
-Friday                   1684 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.78 % 
-Saturday                 1399 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.28 % 
-Sunday                   1888 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.58 % 
+Monday                   1796 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.75 % 
+Tuesday                  1610 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.12 % 
+Wednesday                1415 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.41 % 
+Thursday                 1612 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
+Friday                   1684 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.77 % 
+Saturday                 1399 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.27 % 
+Sunday                   1888 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.56 % 
 ```
 
 
@@ -104,51 +104,30 @@ Sunday                   1888 commits        ████░░░░░░░�
 🕑︎ Time Zone: Australia/Melbourne
 
 💬 Programming Languages: 
-Other                    46 hrs 54 mins      ████████████████████░░░░░   81.63 % 
-Rust                     6 hrs 14 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.86 % 
-Image (png)              3 hrs 4 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.35 % 
-Markdown                 43 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
-TOML                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 % 
+Other                    47 hrs 56 mins      ██████████████████████░░░   87.54 % 
+Image (png)              3 hrs 19 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.08 % 
+Rust                     2 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
+Markdown                 32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
+TypeScript               23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
 
 🔥 Editors: 
-Pi                       49 hrs 12 mins      █████████████████████░░░░   85.64 % 
-Zed                      8 hrs 15 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.36 % 
+Pi                       54 hrs 45 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-cabinet-studio-design    32 hrs 1 min        ██████████████░░░░░░░░░░░   55.74 % 
-Comfy-Tatami             8 hrs 47 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.31 % 
-cabinet-studio-cnc       7 hrs 52 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.72 % 
-Blum_hinge_drilling_spec_3 hrs 45 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.54 % 
-cabinet-studio-crates    2 hrs 35 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.52 % 
+cabinet-studio-design    33 hrs 11 mins      ███████████████░░░░░░░░░░   60.63 % 
+Comfy-Tatami             8 hrs 47 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.06 % 
+cabinet-studio-cnc       4 hrs 17 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.82 % 
+cabinet-studio-web       3 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.04 % 
+cabinet-studio-crates    2 hrs 42 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
 
 💻 Operating System: 
-Mac                      57 hrs 27 mins      █████████████████████████   100.00 % 
+Mac                      54 hrs 45 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 15 mins (14.36%)
-
-✍️ 25,737 lines written by AI, 7,428 lines written by hand (77.6% AI-written)
-
-🔤 893,825,203 Input Tokens, 4,058,010 Output Tokens
-
-💵 $5340.86 Estimated AI Cost This Week
-
-🧠 4317 AI Sessions, 401 AI Prompts
-
-Ember                    10,840 lines        ██████████████░░░░░░░░░░░   55.21 % 
-DeepSeek                 3,322 lines         ████░░░░░░░░░░░░░░░░░░░░░   16.92 % 
-Qwen                     2,636 lines         ███░░░░░░░░░░░░░░░░░░░░░░   13.43 % 
-Jev                      2,633 lines         ███░░░░░░░░░░░░░░░░░░░░░░   13.41 % 
-GPT                      202 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.03 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 77.6% of written lines came from AI
-📄 Detailed Prompter — average 607 characters per prompt
-🎯 One-Shot Prompter — average 0 prompts per session
-🚀 High AI Trust — 46.06% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in TypeScript** 
@@ -168,7 +147,7 @@ Go                       3 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/lst97/lst97/main/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 23:34:12 UTC
+ Last Updated on 23/12/2026 23:33:11 UTC
 <!--END_SECTION:waka-->
 
 </details>
