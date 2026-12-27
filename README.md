@@ -61,7 +61,7 @@ Smaller open-source work: [smartplay-hk-oss](https://github.com/lst97/smartplay-
 <!--START_SECTION:waka-->
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-826%20hrs%2046%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-76.00%20million%20lines%20of%20code-blue?style=flat)
 
@@ -104,24 +104,24 @@ Sunday                   1888 commits        ████░░░░░░░�
 🕑︎ Time Zone: Australia/Melbourne
 
 💬 Programming Languages: 
-Other                    41 hrs 28 mins      ██████████████████████░░░   87.84 % 
-Image (png)              3 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   06.36 % 
-Rust                     1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.56 % 
-TypeScript               50 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
-Markdown                 18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.64 % 
+Other                    34 hrs 26 mins      ██████████████████████░░░   87.87 % 
+Image (png)              2 hrs 33 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.54 % 
+Rust                     49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
+TypeScript               45 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
+Markdown                 16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.69 % 
 
 🔥 Editors: 
-Pi                       47 hrs 12 mins      █████████████████████████   100.00 % 
+Pi                       39 hrs 11 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-cabinet-studio-design    26 hrs 12 mins      ██████████████░░░░░░░░░░░   55.50 % 
-Comfy-Tatami             8 hrs 47 mins       █████░░░░░░░░░░░░░░░░░░░░   18.63 % 
-cabinet-studio-web       6 hrs 33 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.91 % 
-cabinet-studio-cnc       2 hrs 16 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.83 % 
-tmp                      2 hrs 2 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
+cabinet-studio-design    21 hrs 53 mins      ██████████████░░░░░░░░░░░   55.83 % 
+Comfy-Tatami             7 hrs 42 mins       █████░░░░░░░░░░░░░░░░░░░░   19.68 % 
+cabinet-studio-web       6 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.75 % 
+tmp                      1 hr 50 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.71 % 
+CAM-data_SPACE-TWIN_TANDE24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.06 % 
 
 💻 Operating System: 
-Mac                      47 hrs 12 mins      █████████████████████████   100.00 % 
+Mac                      39 hrs 11 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -147,7 +147,7 @@ Go                       3 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/lst97/lst97/main/assets/bar_graph.png)
 
 
- Last Updated on 26/12/2026 22:23:59 UTC
+ Last Updated on 27/12/2026 22:41:22 UTC
 <!--END_SECTION:waka-->
 
 </details>
