@@ -104,24 +104,24 @@ Sunday                   1888 commits        ████░░░░░░░�
 🕑︎ Time Zone: Australia/Melbourne
 
 💬 Programming Languages: 
-Other                    34 hrs 26 mins      ██████████████████████░░░   87.87 % 
-Image (png)              2 hrs 33 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.54 % 
-Rust                     49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
-TypeScript               45 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.95 % 
-Markdown                 16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.69 % 
+Other                    30 hrs 28 mins      ██████████████████████░░░   87.13 % 
+Image (png)              2 hrs 23 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
+Rust                     45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.19 % 
+TypeScript               45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.18 % 
+Markdown                 14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.71 % 
 
 🔥 Editors: 
-Pi                       39 hrs 11 mins      █████████████████████████   100.00 % 
+Pi                       34 hrs 58 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-cabinet-studio-design    21 hrs 53 mins      ██████████████░░░░░░░░░░░   55.83 % 
-Comfy-Tatami             7 hrs 42 mins       █████░░░░░░░░░░░░░░░░░░░░   19.68 % 
-cabinet-studio-web       6 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.75 % 
-tmp                      1 hr 50 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.71 % 
-CAM-data_SPACE-TWIN_TANDE24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.06 % 
+cabinet-studio-design    19 hrs 41 mins      ██████████████░░░░░░░░░░░   56.30 % 
+cabinet-studio-web       6 hrs 33 mins       █████░░░░░░░░░░░░░░░░░░░░   18.77 % 
+Comfy-Tatami             5 hrs 41 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.25 % 
+tmp                      1 hr 50 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.27 % 
+CAM-data_SPACE-TWIN_TANDE24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.19 % 
 
 💻 Operating System: 
-Mac                      39 hrs 11 mins      █████████████████████████   100.00 % 
+Mac                      34 hrs 58 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -147,7 +147,7 @@ Go                       3 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/lst97/lst97/main/assets/bar_graph.png)
 
 
- Last Updated on 27/12/2026 22:41:22 UTC
+ Last Updated on 29/12/2026 02:09:42 UTC
 <!--END_SECTION:waka-->
 
 </details>
