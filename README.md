@@ -63,13 +63,13 @@ Smaller open-source work: [smartplay-hk-oss](https://github.com/lst97/smartplay-
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-76.00%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-76.17%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 412.8 kB Used in GitHub's Storage 
  > 
-> 🏆 4,327 Contributions in the Year 2026
+> 🏆 4,371 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -80,21 +80,21 @@ Smaller open-source work: [smartplay-hk-oss](https://github.com/lst97/smartplay-
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                196 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
-🌆 Daytime                3218 commits        ███████░░░░░░░░░░░░░░░░░░   28.24 % 
-🌃 Evening                5348 commits        ████████████░░░░░░░░░░░░░   46.94 % 
-🌙 Night                  2632 commits        ██████░░░░░░░░░░░░░░░░░░░   23.10 % 
+🌞 Morning                196 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.71 % 
+🌆 Daytime                3228 commits        ███████░░░░░░░░░░░░░░░░░░   28.22 % 
+🌃 Evening                5382 commits        ████████████░░░░░░░░░░░░░   47.05 % 
+🌙 Night                  2632 commits        ██████░░░░░░░░░░░░░░░░░░░   23.01 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   1795 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.75 % 
-Tuesday                  1609 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.12 % 
-Wednesday                1415 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.42 % 
-Thursday                 1611 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
-Friday                   1682 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.76 % 
-Saturday                 1394 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
-Sunday                   1888 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.57 % 
+Monday                   1795 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
+Tuesday                  1609 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.07 % 
+Wednesday                1443 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.62 % 
+Thursday                 1611 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.08 % 
+Friday                   1682 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.71 % 
+Saturday                 1410 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.33 % 
+Sunday                   1888 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.51 % 
 ```
 
 
@@ -104,24 +104,24 @@ Sunday                   1888 commits        ████░░░░░░░�
 🕑︎ Time Zone: Australia/Melbourne
 
 💬 Programming Languages: 
-Other                    17 hrs 9 mins       █████████████████████░░░░   84.67 % 
-Image (png)              1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
-TypeScript               45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.77 % 
-Rust                     23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.90 % 
-Markdown                 12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 % 
+Other                    9 hrs 32 mins       ██████████████████████░░░   86.03 % 
+Image (png)              31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
+TypeScript               28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.28 % 
+Rust                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.87 % 
+Markdown                 9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 % 
 
 🔥 Editors: 
-Pi                       20 hrs 15 mins      █████████████████████████   100.00 % 
+Pi                       11 hrs 5 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-cabinet-studio-design    11 hrs 14 mins      ██████████████░░░░░░░░░░░   55.51 % 
-cabinet-studio-web       6 hrs 33 mins       ████████░░░░░░░░░░░░░░░░░   32.40 % 
-tmp                      1 hr 38 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.14 % 
-CAM-data_SPACE-TWIN_TANDE24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.05 % 
-cabinet-studio-crates    6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
+cabinet-studio-design    5 hrs 17 mins       ████████████░░░░░░░░░░░░░   47.67 % 
+cabinet-studio-web       3 hrs 40 mins       ████████░░░░░░░░░░░░░░░░░   33.15 % 
+tmp                      1 hr 21 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.26 % 
+CAM-data_SPACE-TWIN_TANDE24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.75 % 
+ACE-Music-V1-Flash       5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
 
 💻 Operating System: 
-Mac                      20 hrs 15 mins      █████████████████████████   100.00 % 
+Mac                      11 hrs 5 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -147,7 +147,7 @@ Go                       3 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/lst97/lst97/main/assets/bar_graph.png)
 
 
- Last Updated on 29/12/2026 23:59:44 UTC
+ Last Updated on 31/12/2026 00:01:41 UTC
 <!--END_SECTION:waka-->
 
 </details>
